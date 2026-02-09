@@ -1,0 +1,7 @@
+﻿venv/
+__pycache__/
+*.pyc
+*.dll
+*.lib
+*.so
+data/raw/complaints.csv
